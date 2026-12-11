@@ -1,0 +1,16 @@
+[
+  {
+    "timestamp": "2026-12-10 21:12:15 +04",
+    "validated_buys_count": 0,
+    "top_buy_pick": null,
+    "top_buy_tier": null,
+    "buy_score": null,
+    "highest_market_coin": "NEAR",
+    "highest_market_buy_score": 49.05,
+    "pdf_path": "reports/crypto_brief_20261210_2112.pdf",
+    "html_path": "reports/crypto_brief_20261210_2112.html",
+    "latest_pdf_path": "reports/LATEST_REPORT.pdf",
+    "latest_html_path": "reports/LATEST_REPORT.html",
+    "local_smtp_delivered": false
+  }
+]

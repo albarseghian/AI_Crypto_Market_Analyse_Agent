@@ -1,0 +1,17 @@
+[Unit]
+Description=Local AI Crypto Market Analyst & Advisory Agent (Daily 10:00 PM Asia/Yerevan)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/cognaize/Desktop/das/2026_2nd year/AI_1semestr/part2_agent/crypto_langgraph_agent
+EnvironmentFile=/home/cognaize/Desktop/das/2026_2nd year/AI_1semestr/part2_agent/crypto_langgraph_agent/.env
+ExecStart="/home/cognaize/Desktop/das/2026_2nd year/AI_1semestr/part2_agent/crypto_langgraph_agent/.venv/bin/python" scheduler.py
+Restart=on-failure
+RestartSec=15
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target

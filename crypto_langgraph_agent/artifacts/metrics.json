@@ -1,0 +1,121 @@
+{
+  "trained_at": "2026-12-10T16:17:34.713423+00:00",
+  "total_samples": 21350,
+  "symbols_count": 10,
+  "features": [
+    "rsi_14",
+    "macd_norm",
+    "macd_signal_norm",
+    "macd_hist_norm",
+    "ema_9_ratio",
+    "ema_21_ratio",
+    "ema_50_ratio",
+    "ema_9_21_spread",
+    "ema_21_50_spread",
+    "bb_pband",
+    "bb_width_norm",
+    "atr_14_norm",
+    "volume_zscore",
+    "ret_4h",
+    "ret_1d",
+    "ret_3d",
+    "ret_7d",
+    "realized_vol_1d",
+    "realized_vol_7d"
+  ],
+  "class_distribution": {
+    "SELL": 6431,
+    "KEEP": 9645,
+    "BUY": 5274
+  },
+  "cv_scheme": "Walk-Forward TimeSeriesSplit (n_splits=5, purge_gap=60)",
+  "oos_accuracy": 0.4414,
+  "oos_f1_macro": 0.368,
+  "oos_f1_weighted": 0.4073,
+  "naive_majority_baseline_accuracy": 0.4517,
+  "high_conf_buy_positive_24h_rate": 0.9444,
+  "high_conf_buy_sample_count": 18,
+  "confusion_matrix_labels": [
+    "SELL",
+    "KEEP",
+    "BUY"
+  ],
+  "confusion_matrix": [
+    [
+      952,
+      3134,
+      1203
+    ],
+    [
+      875,
+      5808,
+      1353
+    ],
+    [
+      755,
+      2617,
+      1093
+    ]
+  ],
+  "return_regressor_oos_mae_pct": 2.5651,
+  "return_regressor_oos_rmse_pct": 3.7641,
+  "volatility_regressor_oos_mae_pct": 1.3355,
+  "volatility_regressor_oos_rmse_pct": 1.9904,
+  "folds": [
+    {
+      "fold": 1,
+      "train_samples": 3500,
+      "val_samples": 3558,
+      "accuracy": 0.2976,
+      "f1_macro": 0.2329,
+      "f1_weighted": 0.2099,
+      "return_mae_pct": 2.647,
+      "volatility_mae_pct": 1.1693
+    },
+    {
+      "fold": 2,
+      "train_samples": 7058,
+      "val_samples": 3558,
+      "accuracy": 0.5003,
+      "f1_macro": 0.2744,
+      "f1_weighted": 0.3673,
+      "return_mae_pct": 2.3901,
+      "volatility_mae_pct": 1.2441
+    },
+    {
+      "fold": 3,
+      "train_samples": 10616,
+      "val_samples": 3558,
+      "accuracy": 0.532,
+      "f1_macro": 0.3249,
+      "f1_weighted": 0.4403,
+      "return_mae_pct": 1.8799,
+      "volatility_mae_pct": 1.0294
+    },
+    {
+      "fold": 4,
+      "train_samples": 14174,
+      "val_samples": 3558,
+      "accuracy": 0.4407,
+      "f1_macro": 0.2779,
+      "f1_weighted": 0.3178,
+      "return_mae_pct": 3.0625,
+      "volatility_mae_pct": 1.3186
+    },
+    {
+      "fold": 5,
+      "train_samples": 17732,
+      "val_samples": 3558,
+      "accuracy": 0.4365,
+      "f1_macro": 0.3948,
+      "f1_weighted": 0.4113,
+      "return_mae_pct": 2.8459,
+      "volatility_mae_pct": 1.916
+    }
+  ],
+  "missing_value_audit": {
+    "raw_rows": 21900,
+    "warmup_or_unlabeled_dropped": 550,
+    "clean_training_rows": 21350
+  }
+}
